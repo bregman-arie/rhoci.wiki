@@ -1,4 +1,4 @@
-# Red Hat OpenStack CI (RHOCI)
+# Welcome to the RHOCI Wiki
 ### The CI dashboard of OpenStack RedHat
 
 RHOCI is a CI dashboard for OpenStack RedHat. Some if its features:
@@ -8,5 +8,10 @@ RHOCI is a CI dashboard for OpenStack RedHat. Some if its features:
 * Generate job definitions
 * CI status summary
 
-User guide
-Developer guide
+## User guide
+
+If you would like to use RHOCI click [here](https://github.com/bregman-arie/rhoci/wiki/User_guide)
+
+## Developer guide
+
+If you would like to contribute to RHOCI click [here](https://github.com/bregman-arie/rhoci/wiki/Developer_guide)
