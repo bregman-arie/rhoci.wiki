@@ -2,7 +2,8 @@
 
 ### Topics
 
-* Database(https://github.com/bregman-arie/rhoci/wiki/Database)
 * Agent(https://github.com/bregman-arie/rhoci/wiki/Agent)
+* Database(https://github.com/bregman-arie/rhoci/wiki/Database)
 * UI(https://github.com/bregman-arie/rhoci/wiki/UI)
 * API(https://github.com/bregman-arie/rhoci/wiki/API)
+* Pages(https://github.com/bregman-arie/rhoci/wiki/Pages)

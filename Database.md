@@ -1,13 +1,12 @@
 # Database - Developer Guide
 
-This file includes all the information you need to know about RHOCI database as the developer.
-It's written in a form of Q&A.
+This file includes all the information you need to know about RHOCI database.
 
 
 * What database is used and why?
 
 ```
-RHOCI is using SQLite 
+RHOCI is using SQLite because it doesn't need anything more complex than that ;)
 ```
 
 * Where do I add a new table?

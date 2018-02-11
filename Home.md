@@ -1,7 +1,7 @@
 # Welcome to the RHOCI Wiki
-### The CI dashboard of OpenStack RedHat
+### The CI dashboard of Red Hat OpenStack
 
-RHOCI is a CI dashboard for OpenStack RedHat. Some if its features:
+RHOCI is a CI dashboard for Red Hat OpenStack. Some if its features:
 
 * Global view of jobs, builds and tests with filtering across Jenkins
 * Failure analyzing for builds that failed
