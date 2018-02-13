@@ -16,3 +16,11 @@ If you add an entire new view:
 
 * Add it to the navigation bar as described in next question
 ```
+
+* How do I add a new tab in navigation bar?
+
+```
+You add it [navbar.html](https://github.com/bregman-arie/rhoci/blob/master/rhoci/templates/navbar.html)
+More specifically under <ul class="nav navbar-nav navbar-primary">
+Just note if you want to add it to existing dropdown or as a new button.
+```

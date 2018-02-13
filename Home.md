@@ -15,3 +15,7 @@ If you would like to use RHOCI click [here](https://github.com/bregman-arie/rhoc
 ## Developer guide
 
 If you would like to contribute to RHOCI click [here](https://github.com/bregman-arie/rhoci/wiki/Developer_guide)
+
+## Overview
+
+<div align="center"><img src="./images/overview.png" alt="RHOCI Overview"></div><hr />
